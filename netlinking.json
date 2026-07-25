@@ -1,0 +1,1015 @@
+{
+ "generated": "2026-07-25 05:56 UTC",
+ "domain": "dordogne-perigord-tourisme.fr",
+ "overview": {
+  "dordogne-perigord-tourisme.fr": {
+   "ascore": 49,
+   "backlinks": 65526,
+   "refdomains": 2842,
+   "follow": 61542,
+   "nofollow": 4032
+  }
+ },
+ "historical": [
+  {
+   "date": "2025-05",
+   "backlinks": 97590,
+   "refdomains": 2452
+  },
+  {
+   "date": "2025-06",
+   "backlinks": 87689,
+   "refdomains": 2531
+  },
+  {
+   "date": "2025-07",
+   "backlinks": 88635,
+   "refdomains": 2598
+  },
+  {
+   "date": "2025-08",
+   "backlinks": 96996,
+   "refdomains": 2621
+  },
+  {
+   "date": "2025-09",
+   "backlinks": 83945,
+   "refdomains": 2603
+  },
+  {
+   "date": "2025-10",
+   "backlinks": 79425,
+   "refdomains": 2662
+  },
+  {
+   "date": "2025-11",
+   "backlinks": 68543,
+   "refdomains": 2986
+  },
+  {
+   "date": "2025-12",
+   "backlinks": 66837,
+   "refdomains": 2961
+  },
+  {
+   "date": "2026-01",
+   "backlinks": 68188,
+   "refdomains": 2929
+  },
+  {
+   "date": "2026-02",
+   "backlinks": 70755,
+   "refdomains": 2835
+  },
+  {
+   "date": "2026-03",
+   "backlinks": 74507,
+   "refdomains": 2888
+  },
+  {
+   "date": "2026-04",
+   "backlinks": 75313,
+   "refdomains": 2934
+  },
+  {
+   "date": "2026-05",
+   "backlinks": 69895,
+   "refdomains": 2929
+  },
+  {
+   "date": "2026-06",
+   "backlinks": 66493,
+   "refdomains": 2797
+  },
+  {
+   "date": "2026-07",
+   "backlinks": 65526,
+   "refdomains": 2842
+  }
+ ],
+ "refdomains": [
+  {
+   "domain": "google.com",
+   "ascore": 100,
+   "backlinks": 24,
+   "country": "us"
+  },
+  {
+   "domain": "theguardian.com",
+   "ascore": 100,
+   "backlinks": 3,
+   "country": "us"
+  },
+  {
+   "domain": "wikipedia.org",
+   "ascore": 100,
+   "backlinks": 34,
+   "country": "us"
+  },
+  {
+   "domain": "yahoo.com",
+   "ascore": 100,
+   "backlinks": 73,
+   "country": "us"
+  },
+  {
+   "domain": "bing.com",
+   "ascore": 95,
+   "backlinks": 39,
+   "country": "tr"
+  },
+  {
+   "domain": "elpais.com",
+   "ascore": 92,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "ouest-france.fr",
+   "ascore": 91,
+   "backlinks": 13,
+   "country": "fr"
+  },
+  {
+   "domain": "linktr.ee",
+   "ascore": 89,
+   "backlinks": 2,
+   "country": "us"
+  },
+  {
+   "domain": "airbnb.com",
+   "ascore": 86,
+   "backlinks": 1,
+   "country": "tr"
+  },
+  {
+   "domain": "francetvinfo.fr",
+   "ascore": 86,
+   "backlinks": 4,
+   "country": "us"
+  },
+  {
+   "domain": "orf.at",
+   "ascore": 85,
+   "backlinks": 2,
+   "country": "at"
+  },
+  {
+   "domain": "substack.com",
+   "ascore": 85,
+   "backlinks": 4,
+   "country": ""
+  },
+  {
+   "domain": "nationalgeographic.com",
+   "ascore": 84,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "independent.co.uk",
+   "ascore": 83,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "elperiodico.com",
+   "ascore": 82,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "radiofrance.fr",
+   "ascore": 82,
+   "backlinks": 7,
+   "country": "us"
+  },
+  {
+   "domain": "welt.de",
+   "ascore": 82,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "franceinfo.fr",
+   "ascore": 81,
+   "backlinks": 3,
+   "country": "us"
+  },
+  {
+   "domain": "lavanguardia.com",
+   "ascore": 81,
+   "backlinks": 1,
+   "country": "tr"
+  },
+  {
+   "domain": "libero.it",
+   "ascore": 81,
+   "backlinks": 1,
+   "country": "it"
+  },
+  {
+   "domain": "20minutes.fr",
+   "ascore": 80,
+   "backlinks": 2,
+   "country": "us"
+  },
+  {
+   "domain": "jimdofree.com",
+   "ascore": 80,
+   "backlinks": 50,
+   "country": "de"
+  },
+  {
+   "domain": "telegraph.co.uk",
+   "ascore": 80,
+   "backlinks": 3,
+   "country": "tr"
+  },
+  {
+   "domain": "pixnet.net",
+   "ascore": 79,
+   "backlinks": 1,
+   "country": "tw"
+  },
+  {
+   "domain": "express.co.uk",
+   "ascore": 78,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "wikivoyage.org",
+   "ascore": 78,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "elle.fr",
+   "ascore": 77,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "francebleu.fr",
+   "ascore": 77,
+   "backlinks": 71,
+   "country": "gr"
+  },
+  {
+   "domain": "krone.at",
+   "ascore": 77,
+   "backlinks": 1,
+   "country": "us"
+  },
+  {
+   "domain": "actu.fr",
+   "ascore": 76,
+   "backlinks": 17,
+   "country": ""
+  }
+ ],
+ "anchors": [
+  {
+   "anchor": "dordogne périgord tourisme ici.",
+   "domains": 1,
+   "backlinks": 5913,
+   "toxic": false
+  },
+  {
+   "anchor": "👉 découvrez les châteaux participants",
+   "domains": 1,
+   "backlinks": 3679,
+   "toxic": false
+  },
+  {
+   "anchor": "<EmptyAnchor>",
+   "domains": 150,
+   "backlinks": 3030,
+   "toxic": false
+  },
+  {
+   "anchor": "visiter ce site",
+   "domains": 1,
+   "backlinks": 2063,
+   "toxic": false
+  },
+  {
+   "anchor": "dordogne périgord tourisme",
+   "domains": 129,
+   "backlinks": 1651,
+   "toxic": false
+  },
+  {
+   "anchor": "púrpura",
+   "domains": 1,
+   "backlinks": 1052,
+   "toxic": false
+  },
+  {
+   "anchor": "restaurant le commerce",
+   "domains": 1,
+   "backlinks": 677,
+   "toxic": false
+  },
+  {
+   "anchor": "les incontournables de la dordogne",
+   "domains": 1,
+   "backlinks": 672,
+   "toxic": false
+  },
+  {
+   "anchor": "www.dordogne-perigord-tourisme.fr",
+   "domains": 172,
+   "backlinks": 613,
+   "toxic": false
+  },
+  {
+   "anchor": "dordogne-perigord-tourisme.fr",
+   "domains": 368,
+   "backlinks": 607,
+   "toxic": false
+  },
+  {
+   "anchor": "http://www.dordogne-perigord-tourisme.fr/fr/randonnee-cyclotourisme-458.htm",
+   "domains": 4,
+   "backlinks": 459,
+   "toxic": false
+  },
+  {
+   "anchor": "dordogne",
+   "domains": 172,
+   "backlinks": 446,
+   "toxic": false
+  },
+  {
+   "anchor": "https://www.dordogne-perigord-tourisme.fr/chateaux-en-fete/tous-les-chateaux-participants/",
+   "domains": 1,
+   "backlinks": 431,
+   "toxic": false
+  },
+  {
+   "anchor": "dordogne-perigord-tourisme",
+   "domains": 54,
+   "backlinks": 424,
+   "toxic": false
+  },
+  {
+   "anchor": "https://www.dordogne-perigord-tourisme.fr/espace-pro/cdt-dordogne/",
+   "domains": 1,
+   "backlinks": 393,
+   "toxic": false
+  },
+  {
+   "anchor": "0 locations de vacances sur dordogne-périgord-tourisme.fr",
+   "domains": 1,
+   "backlinks": 358,
+   "toxic": false
+  },
+  {
+   "anchor": "locations de vacances en dordogne",
+   "domains": 1,
+   "backlinks": 358,
+   "toxic": false
+  },
+  {
+   "anchor": "locations de vacances sur dordogne-périgord-tourisme.fr",
+   "domains": 1,
+   "backlinks": 358,
+   "toxic": false
+  },
+  {
+   "anchor": "backlinks for dordogne-perigord-tourisme.fr",
+   "domains": 261,
+   "backlinks": 314,
+   "toxic": false
+  },
+  {
+   "anchor": "dordogne-périgord tourisme dordogne-périgord tourisme",
+   "domains": 1,
+   "backlinks": 288,
+   "toxic": false
+  },
+  {
+   "anchor": "la réservation en ligne sur votre site",
+   "domains": 1,
+   "backlinks": 244,
+   "toxic": false
+  },
+  {
+   "anchor": "proposez de la réservation en ligne",
+   "domains": 1,
+   "backlinks": 244,
+   "toxic": false
+  },
+  {
+   "anchor": "départemental",
+   "domains": 1,
+   "backlinks": 240,
+   "toxic": false
+  },
+  {
+   "anchor": "dordogne périgord tourisme france",
+   "domains": 4,
+   "backlinks": 239,
+   "toxic": false
+  },
+  {
+   "anchor": "dordogne périgord tourism",
+   "domains": 5,
+   "backlinks": 222,
+   "toxic": false
+  }
+ ],
+ "toxic_backlinks": 0,
+ "pages": {
+  "https://www.dordogne-perigord-tourisme.fr": {
+   "bl": 13650,
+   "rd": 781
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/patrimoine": {
+   "bl": 5949,
+   "rd": 5
+  },
+  "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/bouger/canoe": {
+   "bl": 3381,
+   "rd": 187
+  },
+  "https://www.dordogne-perigord-tourisme.fr/chateaux-en-fete": {
+   "bl": 3236,
+   "rd": 257
+  },
+  "http://www.dordogne-perigord-tourisme.fr": {
+   "bl": 1853,
+   "rd": 408
+  },
+  "https://dordogne-perigord-tourisme.fr": {
+   "bl": 1180,
+   "rd": 582
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/location-vacances": {
+   "bl": 1136,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/decouverte/incontournables": {
+   "bl": 733,
+   "rd": 5
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/restaurants-fermes-auberges/detail": {
+   "bl": 654,
+   "rd": 1
+  },
+  "https://www.plateforme-pros.dordogne-perigord-tourisme.fr": {
+   "bl": 494,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/chateaux-en-fete/tous-les-chateaux-participants": {
+   "bl": 461,
+   "rd": 20
+  },
+  "http://www.dordogne-perigord-tourisme.fr/fr/randonnee-cyclotourisme-458.htm": {
+   "bl": 456,
+   "rd": 4
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/campings": {
+   "bl": 452,
+   "rd": 4
+  },
+  "https://www.dordogne-perigord-tourisme.fr/offres/les-cinq-chateaux-vezac-vezac-fr-2941921": {
+   "bl": 297,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/hotels": {
+   "bl": 266,
+   "rd": 1
+  },
+  "http://dordogne-perigord-tourisme.fr": {
+   "bl": 254,
+   "rd": 192
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pro/observatoire-55.htm": {
+   "bl": 243,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/bouger/randonnee-dordogne": {
+   "bl": 207,
+   "rd": 10
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/chambres-hotes": {
+   "bl": 206,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pro/le-cdt-dordogne-54.htm": {
+   "bl": 164,
+   "rd": 5
+  },
+  "https://www.dordogne-perigord-tourisme.fr/chateaux-en-fete/tous-les-chateaux-participants/chartreuse-de-bignac": {
+   "bl": 156,
+   "rd": 14
+  },
+  "https://www.dordogne-perigord-tourisme.fr/espace-pro/chambre-hotes-reference": {
+   "bl": 156,
+   "rd": 4
+  },
+  "https://www.dordogne-perigord-tourisme.fr/espace-pro/rando-etape-perigord": {
+   "bl": 152,
+   "rd": 4
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/randonner-au-pays-des-fees-et-des-trolls-2920.htm": {
+   "bl": 146,
+   "rd": 12
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pro": {
+   "bl": 125,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pratique/newsletter": {
+   "bl": 124,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/marches-au-gras": {
+   "bl": 118,
+   "rd": 7
+  },
+  "https://www.dordogne-perigord-tourisme.fr/chateaux-en-fete/bons-plans-sejours": {
+   "bl": 114,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/une-destination-aux-multiples-facettes/villes-villages-caractere/petites-cites-de-caractere/brantome": {
+   "bl": 99,
+   "rd": 43
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/incontournables": {
+   "bl": 96,
+   "rd": 19
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences": {
+   "bl": 96,
+   "rd": 5
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte": {
+   "bl": 89,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pratique": {
+   "bl": 89,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner": {
+   "bl": 89,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sortir": {
+   "bl": 89,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire": {
+   "bl": 89,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pratique/offices-tourisme": {
+   "bl": 86,
+   "rd": 14
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/idees": {
+   "bl": 83,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/presentation": {
+   "bl": 82,
+   "rd": 11
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/gastronomie-vins": {
+   "bl": 79,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/sites-monuments": {
+   "bl": 75,
+   "rd": 8
+  },
+  "http://www.dordogne-perigord-tourisme.fr/voir-faire/loisirs/actifs/randonnee-pedestre/plans-guides": {
+   "bl": 73,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/famille": {
+   "bl": 73,
+   "rd": 5
+  },
+  "https://www.dordogne-perigord-tourisme.fr/erreur-404": {
+   "bl": 71,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sortir/agenda": {
+   "bl": 69,
+   "rd": 4
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/baignade": {
+   "bl": 68,
+   "rd": 4
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/produits-terroir": {
+   "bl": 68,
+   "rd": 5
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/loisirs": {
+   "bl": 67,
+   "rd": 5
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pratique/se-deplacer": {
+   "bl": 66,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sortir/activites-sportives-randonnees": {
+   "bl": 66,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/artisanat-art": {
+   "bl": 65,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/campings-cars": {
+   "bl": 65,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sortir/marches": {
+   "bl": 65,
+   "rd": 4
+  },
+  "https://www.dordogne-perigord-tourisme.fr/mentions-legales": {
+   "bl": 64,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/nature-paysages": {
+   "bl": 63,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/groupes": {
+   "bl": 63,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/presse": {
+   "bl": 63,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sortir/ne-pas-manquer": {
+   "bl": 63,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/restaurants-fermes-auberges": {
+   "bl": 63,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/contact": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/loisirs": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/en-famille-route-1001-chateaux-dordogne-2755.htm": {
+   "bl": 62,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/faire-voyage-passe-musee-rue-temps-qui-passe-2752.htm": {
+   "bl": 62,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/visite-prehistoire-grottes-dordogne-2764.htm": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/voyages-plus-belles-rivieres-dordogne-2763.htm": {
+   "bl": 62,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/liens": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/plan-site": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pratique/documentation": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pratique/meteo": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/pratique/venir": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/recherche": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/hebergements-groupes": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/parcs-residentiels-loirsirs": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/residences-tourisme": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sejourner/villages-vacances": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sortir/brocantes-vide-greniers-braderies": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sortir/festivals": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/venir": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/artisans-art": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/parcours-guidigo-dordogne-perigord": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/parcs-zoos-aquariums": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/villes-villages": {
+   "bl": 62,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/balade-famille-vallee-dordogne-2803.htm": {
+   "bl": 61,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/escapade-insolite-en-trottinette-au-milieu-des-vignes-2851.htm": {
+   "bl": 61,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/ete-dordogne-rythme-festivals-2805.htm": {
+   "bl": 61,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/marches-dordogne-rendez-vous-gourmands-2762.htm": {
+   "bl": 61,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/on-a-decouvert-la-socra-au-service-des-oeuvres-d-art-2754.htm": {
+   "bl": 61,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/que-voir-dordogne-week-end-top-4-lieux-visiter-2806.htm": {
+   "bl": 61,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/sejour-insolite-deux-abbesses-en-vert-2759.htm": {
+   "bl": 61,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/voyage-centre-terre-gouffre-proumeyssac-2753.htm": {
+   "bl": 61,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/balade-velo-famille-vallee-isle-2821.htm": {
+   "bl": 60,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/voir-faire/pass-perigord-avantages": {
+   "bl": 60,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/fete-des-bastides-et-du-vin": {
+   "bl": 57,
+   "rd": 37
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/portraits-du-perigord": {
+   "bl": 56,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/groupes": {
+   "bl": 54,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/pratique/newsletter": {
+   "bl": 54,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/presse": {
+   "bl": 54,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/pro": {
+   "bl": 54,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/40-minutes-au-milieu-des-rapaces-2862.htm": {
+   "bl": 54,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/initiez-vous-a-l-art-de-la-degustation-du-vin-2863.htm": {
+   "bl": 54,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/venez-jouer-avec-histoire-2852.htm": {
+   "bl": 53,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/offres/la-foret-du-vignoble-beaupouyet-fr-2941651": {
+   "bl": 53,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/bouger/randonnee-dordogne/randonnee-velo-dordogne/accueil-velo": {
+   "bl": 52,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/tour-de-france-2026-dordogne-etape-perigueux-bergerac-parcours-infos": {
+   "bl": 47,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/uu-chateau-au-pays-des-bastides-en-perigord--2979.htm": {
+   "bl": 46,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/nos-destinations/vallee-de-la-dordogne": {
+   "bl": 45,
+   "rd": 11
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/en-gabare-pour-un-voyage-dans-le-temps-2886.htm": {
+   "bl": 44,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/une-destination-aux-multiples-facettes/villes-villages-caractere/plus-beaux-villages-de-france": {
+   "bl": 44,
+   "rd": 27
+  },
+  "https://www.dordogne-perigord-tourisme.fr/offres/felibree-101eme-felibree-du-bournat-du-perigord-le-vendredi-eymet-fr-2950557": {
+   "bl": 43,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/une-destination-aux-multiples-facettes/villes-villages-caractere/plus-beaux-villages-de-france/domme": {
+   "bl": 43,
+   "rd": 23
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/les-incontournables/les-sites-les-plus-visites": {
+   "bl": 42,
+   "rd": 12
+  },
+  "https://www.dordogne-perigord-tourisme.fr/offres/chambres-dhotes-au-pays-de-jacquou-fossemagne-fr-2948274": {
+   "bl": 40,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/une-destination-aux-multiples-facettes/villes-villages-caractere/villes-art-et-histoire/sarlat": {
+   "bl": 38,
+   "rd": 18
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/nos-destinations/vallee-de-la-vezere": {
+   "bl": 36,
+   "rd": 15
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/une-destination-aux-multiples-facettes/villes-villages-caractere/plus-beaux-villages-de-france/chateau-castelnaud": {
+   "bl": 35,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/fr/promenades-en-bateaux-gabarre.php": {
+   "bl": 34,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/decouverte/patrimoine": {
+   "bl": 33,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/incontournables/plus-beaux-villages-de-france/domme": {
+   "bl": 33,
+   "rd": 2
+  },
+  "http://www.dordogne-perigord-tourisme.fr/decouverte/loisirs": {
+   "bl": 32,
+   "rd": 2
+  },
+  "http://www.dordogne-perigord-tourisme.fr/fr/gastronomie-et-vins-99.htm": {
+   "bl": 32,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/chateaux-en-fete/toutes-les-animations-proposees": {
+   "bl": 32,
+   "rd": 12
+  },
+  "http://www.dordogne-perigord-tourisme.fr/decouverte/gastronomie-vins": {
+   "bl": 31,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/ete-actif-dordogne": {
+   "bl": 31,
+   "rd": 7
+  },
+  "http://www.dordogne-perigord-tourisme.fr/sortir/marches": {
+   "bl": 30,
+   "rd": 3
+  },
+  "http://www.dordogne-perigord-tourisme.fr/voir-faire/loisirs": {
+   "bl": 30,
+   "rd": 3
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/sport-aventure-patrimoine-perigord-noir-2995.htm": {
+   "bl": 30,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/un-futur-pour-la-nature-rdv-avec-les-animaux-du-monde--2996.htm": {
+   "bl": 30,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/perigueux-vintage-days": {
+   "bl": 30,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/une-destination-aux-multiples-facettes/villes-villages-caractere/plus-beaux-villages-de-france/monpazier": {
+   "bl": 30,
+   "rd": 17
+  },
+  "http://www.dordogne-perigord-tourisme.fr/decouverte/nature-paysages": {
+   "bl": 29,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/sortir/agenda": {
+   "bl": 29,
+   "rd": 3
+  },
+  "http://www.dordogne-perigord-tourisme.fr/voir-faire/famille": {
+   "bl": 29,
+   "rd": 2
+  },
+  "http://www.dordogne-perigord-tourisme.fr/voir-faire/produits-terroir": {
+   "bl": 29,
+   "rd": 2
+  },
+  "http://www.dordogne-perigord-tourisme.fr/voir-faire/sites-monuments": {
+   "bl": 29,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/decouverte/portraits-du-perigord/laura-leeson-3002.htm": {
+   "bl": 29,
+   "rd": 1
+  },
+  "https://www.dordogne-perigord-tourisme.fr/experiences/a-la-recherche-des-truffes-l-or-noir-du-perigord-3014.htm": {
+   "bl": 29,
+   "rd": 2
+  },
+  "http://www.dordogne-perigord-tourisme.fr/decouverte/artisanat-art": {
+   "bl": 28,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/decouverte/presentation": {
+   "bl": 28,
+   "rd": 2
+  },
+  "http://www.dordogne-perigord-tourisme.fr/voir-faire/baignade": {
+   "bl": 28,
+   "rd": 2
+  },
+  "https://www.dordogne-perigord-tourisme.fr/sinspirer/une-destination-aux-multiples-facettes/villes-villages-caractere/plus-beaux-villages-de-france/la-roque-gageac": {
+   "bl": 28,
+   "rd": 14
+  },
+  "http://www.dordogne-perigord-tourisme.fr/campings/abjat-sur-bandiat": {
+   "bl": 27,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/campings/alles-sur-dordogne": {
+   "bl": 27,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/campings/angoisse": {
+   "bl": 27,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/campings/antonne-et-trigonant": {
+   "bl": 27,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/campings/atur": {
+   "bl": 27,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/campings/badefols-sur-dordogne": {
+   "bl": 27,
+   "rd": 1
+  },
+  "http://www.dordogne-perigord-tourisme.fr/campings/beaumont-du-perigord": {
+   "bl": 27,
+   "rd": 1
+  }
+ }
+}
